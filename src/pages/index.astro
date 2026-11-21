@@ -10,16 +10,21 @@ const posts = allPosts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.
 
 <Layout pageTitle="Wellery - Blog" title="Wellery blog">
 	<Title title="Blog" />
-	<ul class="space-y-4 px-4 list-disc list-outside text-fg">
+	<ul class="divide-y divide-fg/20 overflow-hidden rounded-lg border border-fg/20 text-fg">
 		{
 			posts.map((post) => (
-				<li class="sm:text-lg text-base">
-					<a
-						href={`/posts/${post.id}`}
-						class="text-accent hover:text-accent-hover hover:underline decoration-1 underline-offset-4"
-					>
-						{post.data.title}
-					</a>
+				<li>
+					<article class="px-4 py-4 transition-colors hover:bg-fg/5">
+						<h2 class="sm:text-lg text-base font-medium">
+							<a
+								href={`/posts/${post.id}`}
+								class="text-accent hover:text-accent-hover hover:underline decoration-1 underline-offset-4"
+							>
+								{post.data.title}
+							</a>
+						</h2>
+						<p class="mt-2 text-sm text-fg/80">{post.data.description}</p>
+					</article>
 				</li>
 			))
 		}
