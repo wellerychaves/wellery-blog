@@ -1,0 +1,7 @@
+[fmt]
+printWidth = 100
+sortImports = true
+sortTailwindcss = true
+sortPackageJson = true
+tabWidth = 4
+useTabs = true
