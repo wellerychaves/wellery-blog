@@ -24,8 +24,8 @@
 	--color-fg: var(--color-stone-900);
 	--color-fg-muted: var(--color-stone-600);
 	--color-fg-faint: var(--color-stone-400);
-	--color-accent: var(--color-teal-700);
-	--color-accent-hover: var(--color-teal-900);
+	--color-accent: var(--color-green-700);
+	--color-accent-hover: var(--color-green-900);
 	--color-border: var(--color-stone-200);
 	--color-border-soft: var(--color-stone-200);
 
@@ -40,8 +40,8 @@
 	--color-fg: var(--color-stone-200);
 	--color-fg-muted: var(--color-stone-400);
 	--color-fg-faint: var(--color-stone-500);
-	--color-accent: var(--color-teal-400);
-	--color-accent-hover: var(--color-teal-200);
+	--color-accent: var(--color-green-400);
+	--color-accent-hover: var(--color-green-200);
 	--color-border: var(--color-stone-800);
 	--color-border-soft: var(--color-stone-900);
 }
