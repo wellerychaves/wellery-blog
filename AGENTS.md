@@ -1,4 +1,5 @@
 ## Project
+
 This project is about my personal blog. It uses Bun 1.4.x (after Rust rewrite), Astro 7.4 and the style with com tailwind v4.3.
 
 ## Development Philosophy
