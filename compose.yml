@@ -1,7 +1,6 @@
 services:
     blog:
-        build: .
-        image: wellery-blog
+        image: ghcr.io/wellerychaves/wellery-blog:latest
         container_name: wellery-blog
         restart: unless-stopped
         ports:
