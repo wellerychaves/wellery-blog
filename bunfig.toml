@@ -5,3 +5,8 @@ sortTailwindcss = true
 sortPackageJson = true
 tabWidth = 4
 useTabs = true
+ignorePatterns = ["**/*.astro"]
+
+[lint.categories]
+correctness = "error"
+suspicious = "warn"
